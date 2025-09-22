@@ -1,0 +1,5 @@
+docopt
+requests
+jinja2
+python-dateutil
+opensearch-py
